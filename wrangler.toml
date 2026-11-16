@@ -1,0 +1,6 @@
+name = "kubobeem-f5-apex-proxy"
+main = "src/index.js"
+compatibility_date = "2026-11-10"
+# kubobeem.f5.si/* を www.kubobeem.f5.si（くぁー / kuboes プロフィール）へ中継。
+# Pages のカスタムドメイン追加が f5.si で 400 invalid TLD になるため、apex を直接 Pages に
+# 繋げず Worker で中継している。/me は別ルート kubobeem-f5-me-proxy が処理する。
